@@ -6,14 +6,14 @@
 <!-- stats:start -->
 <p align="center">
 <img src="https://img.shields.io/badge/open%20repos-3-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="open repos: 3">
-<img src="https://img.shields.io/badge/releases%20%C2%B7%2030%20days-80-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="releases · 30 days: 80">
-<img src="https://img.shields.io/badge/last%20release-cad--agent%20v0.50.2%20%C2%B7%20Nov%2020-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last release: cad-agent v0.50.2 · Nov 20">
-<img src="https://img.shields.io/badge/last%20commit-Nov%2020%2012%3A12%20PT-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last commit: Nov 20 12:12 PT">
+<img src="https://img.shields.io/badge/releases%20%C2%B7%2030%20days-82-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="releases · 30 days: 82">
+<img src="https://img.shields.io/badge/last%20release-cad--agent%20v0.51.0%20%C2%B7%20Nov%2021-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last release: cad-agent v0.51.0 · Nov 21">
+<img src="https://img.shields.io/badge/last%20commit-Nov%2021%2005%3A46%20PT-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last commit: Nov 21 05:46 PT">
 </p>
 <!-- stats:end -->
 
 <!-- ticker:start -->
-<p><sub><b>▸ Now building</b> · <a href="https://github.com/Valpatel/cad-agent">cad-agent</a>: Prepare v0.50.3 with the SCADA panel and maintenance…, Nov 20 · <a href="https://github.com/Valpatel/gyropup">gyropup</a>, Nov 11 · <a href="https://github.com/Valpatel/app-soundbox">app-soundbox</a>, Oct 13</sub></p>
+<p><sub><b>▸ Now building</b> · <a href="https://github.com/Valpatel/cad-agent">cad-agent</a>: test(viewer): retain the page-clock Cancel deadline…, Nov 21 · <a href="https://github.com/Valpatel/gyropup">gyropup</a>, Nov 11 · <a href="https://github.com/Valpatel/app-soundbox">app-soundbox</a>, Oct 13</sub></p>
 <!-- ticker:end -->
 
 <table>

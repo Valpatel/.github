@@ -27,7 +27,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .gen/tools/profile/update.py --config profile/live.json profile/README.md
       - name: Redraw the hero
-        run: python3 .gen/tools/hero/heroes.py --spec profile/hero.json
+        run: PYTHONPATH=.gen/tools/hero python3 tools/render_hero.py
       - name: Commit if changed
         run: |
           git add profile/README.md profile/hero.json assets/hero

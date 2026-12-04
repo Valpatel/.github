@@ -1,8 +1,6 @@
-
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Valpatel/.github/main/assets/hero/valpatel-dark.svg">
-  <img src="https://raw.githubusercontent.com/Valpatel/.github/main/assets/hero/valpatel-light.svg" width="100%" alt="Valpatel: engineering the systems behind intelligent machines. An operations overview links Gyropup, cad-agent, Graphlings, Club Fight, val-ark, Tritium, Sound Box and j501-agx-orin, with the latest events from our public repositories.">
+  <img src="https://raw.githubusercontent.com/Valpatel/.github/main/assets/hero/valpatel-light.svg" width="100%" alt="Valpatel Software LLC. Engineering the systems behind intelligent machines. The operations overview connects Gyropup, cad-agent, Graphlings, Club Fight, val-ark, Tritium, Sound Box and j501-agx-orin and lists recent public repository activity.">
 </picture>
 
 <!-- stats:start -->

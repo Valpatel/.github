@@ -32,7 +32,7 @@ jobs:
       - name: Banners match the pinned generator
         run: |
           python3 .gen/tools/hero/heroes.py --check --repo Valpatel/.github=.
-          python3 .gen/tools/hero/heroes.py --check --spec profile/hero.json
+          PYTHONPATH=.gen/tools/hero python3 tools/render_hero.py --check
       - name: README images exist and linked cards are single-scheme
         run: |
           python3 - <<'EOF'

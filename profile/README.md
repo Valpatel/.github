@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Valpatel/.github/main/assets/github-header.svg" width="100%" alt="Valpatel Software LLC">
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Valpatel/.github/main/assets/hero/valpatel-dark.svg">

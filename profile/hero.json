@@ -2,10 +2,8 @@
  "banners": [
   {
    "name": "valpatel",
-   "title": "Valpatel",
+   "title": "Valpatel Software LLC",
    "kind": "hero",
-   "palette": "valpatel",
-   "hud": true,
    "kicker": "Autonomous systems · simulation · AI",
    "out": "assets/hero/valpatel",
    "tagline": "Engineering the systems behind intelligent machines.",
@@ -14,8 +12,8 @@
     "edge AI",
     "Dublin, California"
    ],
-   "alt": "Valpatel: engineering the systems behind intelligent machines. An operations overview links Gyropup, cad-agent, Graphlings, Club Fight, val-ark, Tritium, Sound Box and j501-agx-orin.",
-   "desc": "An operations overview in the style of valpatel.com: each product is a zone round a hub, packets run along the links, agents fly between zones, and the newest real events from Valpatel's public repositories tick in at the bottom (refreshed daily).",
+   "alt": "Valpatel Software LLC. Engineering the systems behind intelligent machines. The operations overview connects Gyropup, cad-agent, Graphlings, Club Fight, val-ark, Tritium, Sound Box and j501-agx-orin and lists recent public repository activity.",
+   "desc": "The Valpatel Software LLC stencil wordmark accompanies a map of eight projects in robotics, simulation and AI. The event log shows recent activity from public repositories and refreshes daily.",
    "motif": {
     "kind": "ops",
     "nodes": [

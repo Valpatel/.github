@@ -6,7 +6,7 @@
 <!-- stats:start -->
 <p align="center">
 <img src="https://img.shields.io/badge/open%20repos-3-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="open repos: 3">
-<img src="https://img.shields.io/badge/releases%20%C2%B7%2030%20days-51-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="releases · 30 days: 51">
+<img src="https://img.shields.io/badge/releases%20%C2%B7%2030%20days-48-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="releases · 30 days: 48">
 <img src="https://img.shields.io/badge/last%20release-cad--agent%20v0.55.2%20%C2%B7%20Dec%206-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last release: cad-agent v0.55.2 · Dec 6">
 <img src="https://img.shields.io/badge/last%20commit-Dec%206%2015%3A47%20PT-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last commit: Dec 6 15:47 PT">
 </p>

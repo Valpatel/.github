@@ -6,14 +6,14 @@
 <!-- stats:start -->
 <p align="center">
 <img src="https://img.shields.io/badge/open%20repos-3-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="open repos: 3">
-<img src="https://img.shields.io/badge/releases%20%C2%B7%2030%20days-48-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="releases · 30 days: 48">
-<img src="https://img.shields.io/badge/last%20release-cad--agent%20v0.55.2%20%C2%B7%20Dec%206-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last release: cad-agent v0.55.2 · Dec 6">
-<img src="https://img.shields.io/badge/last%20commit-Dec%206%2015%3A47%20PT-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last commit: Dec 6 15:47 PT">
+<img src="https://img.shields.io/badge/releases%20%C2%B7%2030%20days-37-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="releases · 30 days: 37">
+<img src="https://img.shields.io/badge/last%20release-cad--agent%20v0.56.0%20%C2%B7%20Dec%2011-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last release: cad-agent v0.56.0 · Dec 11">
+<img src="https://img.shields.io/badge/last%20commit-Dec%2011%2021%3A32%20PT-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last commit: Dec 11 21:32 PT">
 </p>
 <!-- stats:end -->
 
 <!-- ticker:start -->
-<p><sub><b>▸ Now building</b> · <a href="https://github.com/Valpatel/cad-agent">cad-agent</a>: Reviews: clarify who counts as the pusher (#876 review…, Dec 6 · <a href="https://github.com/Valpatel/gyropup">gyropup</a>, Nov 11 · <a href="https://github.com/Valpatel/app-soundbox">app-soundbox</a>, Oct 13</sub></p>
+<p><sub><b>▸ Now building</b> · <a href="https://github.com/Valpatel/cad-agent">cad-agent</a>: Release v0.56.0, Dec 11 · <a href="https://github.com/Valpatel/gyropup">gyropup</a>, Nov 11 · <a href="https://github.com/Valpatel/app-soundbox">app-soundbox</a>, Oct 13</sub></p>
 <!-- ticker:end -->
 
 <table>

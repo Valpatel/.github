@@ -6,14 +6,14 @@
 <!-- stats:start -->
 <p align="center">
 <img src="https://img.shields.io/badge/open%20repos-3-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="open repos: 3">
-<img src="https://img.shields.io/badge/releases%20%C2%B7%2030%20days-15-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="releases · 30 days: 15">
-<img src="https://img.shields.io/badge/last%20release-cad--agent%20v0.57.0%20%C2%B7%20Dec%2021-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last release: cad-agent v0.57.0 · Dec 21">
-<img src="https://img.shields.io/badge/last%20commit-Dec%2022%2005%3A20%20PT-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last commit: Dec 22 05:20 PT">
+<img src="https://img.shields.io/badge/releases%20%C2%B7%2030%20days-16-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="releases · 30 days: 16">
+<img src="https://img.shields.io/badge/last%20release-cad--agent%20v0.58.0%20%C2%B7%20Dec%2027-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last release: cad-agent v0.58.0 · Dec 27">
+<img src="https://img.shields.io/badge/last%20commit-Dec%2027%2019%3A25%20PT-00f0ff?style=for-the-badge&amp;labelColor=05070a" alt="last commit: Dec 27 19:25 PT">
 </p>
 <!-- stats:end -->
 
 <!-- ticker:start -->
-<p><sub><b>▸ Now building</b> · <a href="https://github.com/Valpatel/cad-agent">cad-agent</a>: Give the clearance demo's steps before the demo, so…, Dec 22 · <a href="https://github.com/Valpatel/gyropup">gyropup</a>, Nov 11 · <a href="https://github.com/Valpatel/app-soundbox">app-soundbox</a>, Oct 13</sub></p>
+<p><sub><b>▸ Now building</b> · <a href="https://github.com/Valpatel/cad-agent">cad-agent</a>: Draw the circuit-board diagram top-down, so it fits a…, Dec 27 · <a href="https://github.com/Valpatel/gyropup">gyropup</a>, Dec 27 · <a href="https://github.com/Valpatel/app-soundbox">app-soundbox</a>, Oct 13</sub></p>
 <!-- ticker:end -->
 
 <table>
